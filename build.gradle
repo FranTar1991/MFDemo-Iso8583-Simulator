@@ -3,11 +3,11 @@ plugins {
     id 'application'
 }
 
-group = 'com.kinpos'
+group = 'com.franktardencilla'
 version = '1.0'
 
 application {
-    mainClass = 'com.kinpos.sim.Iso8583Simulator'
+    mainClass = 'com.franktardencilla.mfdemosimulator.Iso8583Simulator'
 }
 
 java {

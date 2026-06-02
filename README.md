@@ -26,29 +26,29 @@ Simulador ISO8583 pequeño para la app demo.
 ## Correr
 
 ```bash
-java -cp build/libs/iso8583-java-simulator-1.0.jar com.kinpos.sim.Iso8583Simulator
+java -cp build/libs/iso8583-java-simulator-1.0.jar com.franktardencilla.mfdemosimulator.Iso8583Simulator
 ```
 
 Puerto diferente:
 
 ```bash
-java -Dport=8002 -cp build/libs/iso8583-java-simulator-1.0.jar com.kinpos.sim.Iso8583Simulator
+java -Dport=8002 -cp build/libs/iso8583-java-simulator-1.0.jar com.franktardencilla.mfdemosimulator.Iso8583Simulator
 ```
 
 Forzar código de respuesta:
 
 ```bash
-java -Drc=05 -cp build/libs/iso8583-java-simulator-1.0.jar com.kinpos.sim.Iso8583Simulator
+java -Drc=05 -cp build/libs/iso8583-java-simulator-1.0.jar com.franktardencilla.mfdemosimulator.Iso8583Simulator
 ```
 
 Configurar llave MAC demo:
 
 ```bash
-java -DmacKey=070F74F70469F0D9070F74F70469F0D9 -cp build/libs/iso8583-java-simulator-1.0.jar com.kinpos.sim.Iso8583Simulator
+java -DmacKey=070F74F70469F0D9070F74F70469F0D9 -cp build/libs/iso8583-java-simulator-1.0.jar com.franktardencilla.mfdemosimulator.Iso8583Simulator
 ```
 
 Exigir Field `64`:
 
 ```bash
-java -DrequireMac=true -cp build/libs/iso8583-java-simulator-1.0.jar com.kinpos.sim.Iso8583Simulator
+java -DrequireMac=true -cp build/libs/iso8583-java-simulator-1.0.jar com.franktardencilla.mfdemosimulator.Iso8583Simulator
 ```

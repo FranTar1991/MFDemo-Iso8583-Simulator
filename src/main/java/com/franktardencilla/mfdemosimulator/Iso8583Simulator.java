@@ -1,4 +1,4 @@
-package com.kinpos.sim;
+package com.franktardencilla.mfdemosimulator;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
